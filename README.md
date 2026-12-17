@@ -1,7 +1,7 @@
 # pony town bio thingy#
 DNI: IF UNDER 17 OR OVER LIKE.. 40 (i am 18) , If youre mean for no reason, evil, think pancakes are better than waffles, hate limestone pie.
 
-I AM THE NUMBER ONE LIMESTONE PIE FAN... (TRUE AND FACTUAL) shes been my favorite pony since 2017! if u also like her a lot then ily and we are automatically frens..
+I AM THE NUMBER ONE LIMESTONE PIE FAN... (TRUE AND FACTUAL) shes been my favorite pony since 2016! if u also like her a lot then ily and we are automatically frens..
 
 discord: .limestonepie.
 
