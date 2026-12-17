@@ -3,28 +3,7 @@ DNI: IF UNDER 16 OR OVER LIKE.. 40, If youre mean for no reason, evil, think pan
 
 I AM THE NUMBER ONE LIMESTONE PIE FAN... (TRUE AND FACTUAL) shes been my favorite pony since 2017! if u also like her a lot then ily and we are automatically frens..
 
-C+H , INT! , W2I I MIGHT BE OFF TAB!  ,  I DONT CARE IF YOUR PIXELS TOUCH MINE!!!!! .   would perfer if you dont cover my pony but its okay if you do!
-
-u cannot rage bait me (because I dont care)
-
-18 years old , vegan 4 the animals , female , bisexual , i like  mimes, minstrels, thespians, acrobats, jugglers, troubadours, tumblers, Flutists and I really love jesters.
-
-# Im really awkward and shy.. sorry lol. , ALSO really bad at spelling. idk
-
-
-
-# HASHTAG CRINGE AND PROUD.
-I mostly cosplay on here! usually off tab too. (I like the music and leave it on in the background when I work) so if i ignore you i'm sorry!!!
-
-will make this look more pretty l8r..
-
-have a good day/night drink lots of water!! okokok bye and thanks 4 reading!!
-
-
-
-
-
-
+discord: .limestonepie.
 
 <!--
 **numberonelimestonepiefan/numberonelimestonepiefan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
